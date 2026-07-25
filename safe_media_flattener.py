@@ -94,8 +94,8 @@ def smart_media_organizer(source_folder_path: str, target_folder_path: Path):
 
 if __name__ == "__main__":
     # Settings
-    source_directory = r"S:\Yarden photos after jpg conversion"
-    desktop_dir = Path.home() / 'Desktop' / 'DuplicatePhotos'
+    source_directory = r"S:\Wifes phootos directory" # Change this to your source directory
+    desktop_dir = Path.home() / 'Desktop' / 'all wifes photos'  # Change this to your desired target directory
     
     # Run the organizer
     smart_media_organizer(source_directory, desktop_dir)
