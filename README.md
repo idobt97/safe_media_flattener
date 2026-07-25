@@ -1,6 +1,6 @@
-# safe_photo_flattener
+# safe_media_flattener
 
-safe_photo_flattener is a small utility that flattens a directory tree by copying all files from a source folder (and its subfolders) into a single target folder, preserving file metadata and avoiding accidental overwrites.
+safe_media_flattener is a small utility that flattens a directory tree by copying all files from a source folder (and its subfolders) into a single target folder, preserving file metadata and avoiding accidental overwrites.
 
 ## Features
 - Copies all files recursively from the source to a single target folder.
@@ -26,11 +26,11 @@ pip install tqdm
 ```
 
 ## Usage
-1. Open `safe_photo_flattener.py` and edit the `source_directory` and `desktop_dir` (target) variables near the bottom of the file to point to your source photos and desired target folder.
+1. Open `safe_media_flattener.py` and edit the `source_directory` and `desktop_dir` (target) variables near the bottom of the file to point to your source media and desired target folder.
 2. Run the script:
 
 ```bash
-python safe_photo_flattener.py
+python safe_media_flattener.py
 ```
 
 The script will scan the source, copy files to the target folder, and print a summary when finished.
@@ -51,7 +51,7 @@ The script will scan the source, copy files to the target folder, and print a su
 - Optionally group files into subfolders by date or camera/album metadata.
 
 ## Files
-- `safe_photo_flattener.py` — main script
+- `safe_media_flattener.py` — main script
 - `requirements.txt` — dependency list
 
 ## License & Author
